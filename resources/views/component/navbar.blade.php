@@ -1,0 +1,115 @@
+<header>
+
+    <div class="p-4">
+        <div class="flex items-center justify-between font-extrabold px-1">
+
+            <!-- LOGO -->
+            <div class="flex items-center ">
+                <!-- LOGO -->
+                <img src="{{ asset('/asset/icon/cropped-logo-ANK-baru-icon-192x192.png') }}"
+                    alt="AIMTOP INDO Logo"
+                    class="h-12 w-auto object-contain">
+
+                <!-- TEXT -->
+                <a href="/" class="leading-tight">
+                    <span class="text-xl md:text-3xl font-extrabold text-gray-500" @scroll.window="scrolled = window.scrollY > 30" :class="scrolled ? '' : ' text-white'">
+                        AIMTOP <span class="text-sm md:text-xl md font-bold">INDO</span>
+                    </span>
+                </a>
+            </div>
+
+
+            <!-- HAMBURGER -->
+            <button @click="mobileOpen = !mobileOpen"
+                class="md:hidden text-gray-500 text-3xl" @scroll.window="scrolled = window.scrollY > 30" :class="scrolled ? '' : ' text-white'">
+                ☰
+            </button>
+
+            <!-- DESKTOP MENU -->
+            <nav class="hidden md:flex items-center gap-8 text-gray-500 font-semibold"
+            @scroll.window="scrolled = window.scrollY > 30"
+        :class="scrolled ? '' : ' text-white'"
+            >
+
+                <!-- ABOUT -->
+                <div class="relative" x-data="{ open: false }" x-cloak>
+                    <button @click="open = !open" class="flex items-center gap-1">
+                        {{ __('app.tent') }} <span>▾</span>
+                    </button>
+
+                    <div x-show="open" @click.outside="open = false" x-cloak
+                        class="absolute mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-56">
+                        <a href="/Tentang/ProfilPerusahaan"
+                            class="block px-4 py-2 hover:bg-gray-100 rounded-lg">
+                            {{ __('app.company_profile') }}
+                        </a>
+                        <a href="/Tentang/SumberDayaManusia"
+                            class="block px-4 py-2 hover:bg-gray-100 rounded-lg">
+                            {{ __('app.human_resource') }}
+                        </a>
+                    </div>
+                </div>
+
+                <!-- BUSINESS -->
+                <div class="relative" x-data="{ open: false }" >
+                    <button @click="open = !open" class="flex items-center gap-1">
+                        {{ __('app.business_area') }} <span>▾</span>
+                    </button>
+
+                    <div x-show="open" @click.outside="open = false" x-cloak
+                        class="absolute mt-2 bg-white text-gray-700 rounded-lg shadow-lg w-72">
+                        <a href="/lingkupbisnis/Bioteknologi" class="block px-4 py-2 hover:bg-gray-100 rounded-lg">
+                            {{ __('app.biotechnology') }}
+                        </a>
+                        <a href="/lingkupbisnis/NonChemicalProcessingTechnology" class="block px-4 py-2 hover:bg-gray-100 rounded-lg">
+                            {{ __('app.non_chemical') }}
+                        </a>
+                        <a href="/lingkupbisnis/GasOilService" class="block px-4 py-2 hover:bg-gray-100 rounded-lg">
+                            {{ __('app.gas_oil') }}
+                        </a>
+                    </div>
+                </div>
+
+                <a href="/Galeri">{{ __('app.gallery') }}</a>
+                <a href="/HubungiKami">{{ __('app.contact') }}</a>
+
+                <!-- LANGUAGE -->
+                <a href="{{ url('/lang/' . (app()->getLocale() === 'id' ? 'en' : 'id')) }}"
+                    class="border border-white px-3 py-1 rounded-lg text-sm hover:bg-white hover:text-[#00A36A] transition">
+                    {{ app()->getLocale() === 'id' ? 'EN' : 'ID' }}
+                </a>
+
+            </nav>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div x-show="mobileOpen" x-transition x-cloak
+        class="md:hidden bg-[#00A36A] text-white px-6 pb-6">
+
+        <div class="border-b border-white/30 py-3">
+            <p class="font-semibold">{{ __('app.tent') }}</p>
+            <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
+                <a href="/Tentang/ProfilPerusahaan">{{ __('app.company_profile') }}</a>
+                <a href="/Tentang/SumberDayaManusia">{{ __('app.human_resource') }}</a>
+            </div>
+        </div>
+
+        <div class="border-b border-white/30 py-3">
+            <p class="font-semibold">{{ __('app.business_area') }}</p>
+            <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
+                <a href="/lingkupbisnis/Bioteknologi">{{ __('app.biotechnology') }}</a>
+                <a href="/lingkupbisnis/NonChemicalProcessingTechnology">{{ __('app.non_chemical') }}</a>
+                <a href="/lingkupbisnis/GasOilService">{{ __('app.gas_oil') }}</a>
+            </div>
+        </div>
+        <a href="/Galeri" class="block py-2 font-semibold">{{ __('app.gallery') }}</a>
+        <a href="/HubungiKami" class="block py-1 font-semibold">{{ __('app.contact') }}</a>
+
+        <!-- LANGUAGE -->
+        <a href="{{ url('/lang/' . (app()->getLocale() === 'id' ? 'en' : 'id')) }}"
+            class="mt-4 block border border-white px-3 py-2 rounded-lg text-sm font-bold text-center">
+            {{ app()->getLocale() === 'id' ? 'EN' : 'ID' }}
+        </a>
+    </div>
+</header>
