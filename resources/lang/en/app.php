@@ -149,14 +149,14 @@ return [
     processing, and asset protection.',
 
     // TAB BUTTON
-    'gtab1' => 'Drilling Waste Water Treatment',
+    'gtab1' => 'Portable Drilling Waste Water Treatment',
     'gtab2' => 'Mobile Desalination Plant',
     'gtab3' => 'Plant Turn Around Service',
-    'gtab4' => 'Filtration Service',
+    'gtab4' => 'Completion fluid Service',
     'gtab5' => 'Engineering, Procurement & Construction',
 
     // TAB CONTENT
-    'gtab1_title' => 'Drilling Waste Water Treatment',
+    'gtab1_title' => 'Portable Drilling Waste Water Treatment',
     'gtab1_sub'   => 'Oil & Solid Separation, Chemical and Biological Treatment, and Water Reuse System',
     'gtab1_desc'  => 'A drilling wastewater treatment system designed to meet environmental standards
     and enable sustainable water reuse.',
@@ -168,7 +168,7 @@ return [
     'gtab3_title' => 'Plant Turn Around Service',
     'gtab3_desc'  => 'Optimization, inspection, and maintenance services for industrial plants.',
 
-    'gtab4_title' => 'Filtration Service',
+    'gtab4_title' => 'Pleasure fluid Service fluid Service',
     'gtab4_desc'  => 'Advanced filtration systems for industrial water and fluid applications.',
 
     'gtab5_title' => 'Engineering, Procurement & Construction',
@@ -186,13 +186,13 @@ return [
     to utilize microorganisms and biological processes
     for efficient, environmentally friendly, and sustainable solutions.',
 
-    'tab_h2s'    => 'Microbial H₂S Removal',
+    'tab_h2s'    => 'Microbial Sulfur Removal',
     'tab_meor'   => 'Microbial Enhanced Oil Recovery',
-    'tab_mwt'    => 'Microbial Water Treatment',
+    'tab_mwt'    => 'Microbial Produce Water Treatment',
     'tab_biof'   => 'Bio Fertilizer',
     'tab_biogas' => 'Biogas Purification',
 
-    'h2s_title'    => 'Microbial H₂S Removal',
+    'h2s_title'    => 'Microbial Sulfur Removal',
     'meor_title'   => 'Microbial Enhanced Oil Recovery',
     'mwt_title'    => 'Microbial Water Treatment',
     'biof_title'   => 'Bio Fertilizer',
@@ -257,7 +257,7 @@ return [
 
     // Section titles
     'about_us' => 'About Us',
-    'business_area' => 'Business Area',
+    'scope_of_work' => 'Scope Of Work',
     'follow_us' => 'Follow Us',
 
     // About Us

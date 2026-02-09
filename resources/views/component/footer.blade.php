@@ -17,26 +17,26 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm text-gray-700">
 
             <!-- Sitemap -->
-    <div class=" text-[#00A36A] px-0 text-start md:px-3 md:text-end">
-        <div class="border-b border-white/30">
-            <p class="font-semibold text-black">{{ __('app.about_us') }}</p>
-            <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
-                <a href="/Tentang/ProfilPerusahaan">{{ __('app.company_profile') }}</a>
-                <a href="/Tentang/SumberDayaManusia">{{ __('app.human_resource') }}</a>
-            </div>
-        </div>
+            <div class=" text-[#00A36A] px-0 text-start md:px-3 md:text-end">
+                <div class="border-b border-white/30">
+                    <p class="font-semibold text-black">{{ __('app.about_us') }}</p>
+                    <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
+                        <a href="/Tentang/ProfilPerusahaan">{{ __('app.company_profile') }}</a>
+                        <a href="/Tentang/SumberDayaManusia">{{ __('app.human_resource') }}</a>
+                    </div>
+                </div>
 
-        <div class="border-b border-white/30 py-3">
-            <p class="font-semibold text-black">{{ __('app.business_area') }}</p>
-            <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
-                <a href="/lingkupbisnis/Bioteknologi">{{ __('app.biotechnology') }}</a>
-                <a href="/lingkupbisnis/NonChemicalProcessingTechnology">{{ __('app.non_chemical') }}</a>
-                <a href="/lingkupbisnis/GasOilService">{{ __('app.gas_oil') }}</a>
+                <div class="border-b border-white/30 py-3">
+                    <p class="font-semibold text-black">{{ __('app.business_area') }}</p>
+                    <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
+                        <a href="/lingkupbisnis/Bioteknologi">{{ __('app.biotechnology') }}</a>
+                        <a href="/lingkupbisnis/NonChemicalProcessingTechnology">{{ __('app.non_chemical') }}</a>
+                        <a href="/lingkupbisnis/GasOilService">{{ __('app.gas_oil') }}</a>
+                    </div>
+                </div>
+                <a href="/Galeri" class="block py-0.5 text-[#00A36A]">{{ __('app.gallery') }}</a>
+                <a href="/HubungiKami" class="block py-0.5 text-[#00A36A]">{{ __('app.contact') }}</a>
             </div>
-        </div>
-        <a href="/Galeri" class="block py-0.5 text-[#00A36A]">{{ __('app.gallery') }}</a>
-        <a href="/HubungiKami" class="block py-0.5 text-[#00A36A]">{{ __('app.contact') }}</a>
-    </div>
             <!-- Social Media -->
             <div class="bg-white max-w-sm">
                 <h4 class="font-semibold mb-4 text-gray-800 text-start">
@@ -96,6 +96,30 @@
                                 AIMTOP Indo Nuansa Kimia
                             </a>
                         </div>
+                    </li>
+
+                    <!-- instagram -->
+                    <li class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-[#00A36A]/10 flex items-center justify-center">
+                            <!-- isntagram Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-5 h-5 text-[#00A36A]"
+                                fill="currentColor"
+                                viewBox="0 0 24 24">
+                                <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5z" />
+                                <path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 1.5a3.5 3.5 0 110 7 3.5 3.5 0 010-7z" />
+                                <circle cx="17.5" cy="6.5" r="1" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-medium text-start">Instagram</p>
+                            <a href="https://www.instagram.com/aimtopindonuansakimia?igsh=MTlpaGdyMjFseHFiMQ=="
+                                class="text-[#00A36A] hover:underline">
+                                aimtopindonuansakimia
+                            </a>
+                        </div>
+                    </li>
+
                     </li>
 
                 </ul>

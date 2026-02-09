@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>@yield('title') - AIMTOPINDO NUANSA KIMIA</title>
-<!-- favicon -->
+    <!-- favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('/asset/icon/favicon.ico') }}">
     <!-- Tailwind CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -23,10 +23,10 @@
     <!-- style -->
     <style>
         body::-webkit-scrollbar {
-  width: 5px;
-  height: 8px;
-  background-color: #aaaaaa; /* or add it to the track */
-}
+            width: 3px;
+            height: 8px;
+            background-color: #aaaaaa;
+        }
 
         .certificateSwiper .swiper-slide {
             transition: all 0.4s ease;

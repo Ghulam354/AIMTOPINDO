@@ -126,7 +126,7 @@
       <!-- Contract Experiences -->
       <div>
         <h3 class="text-white font-bold text-sm sm:text-base mb-4"
-          data-aos="fade-up">
+          data-aos="fade-down">
           {{__('app.condt')}}
         </h3>
         <a
@@ -134,14 +134,14 @@
           target="_blank"
           class="inline-block bg-white text-[#00A36A] font-bold px-8 py-2 rounded-full
                  hover:bg-gray-100 transition"
-          data-aos="flip-up">
+          data-aos="fade-up">
           {{__('app.down')}}
         </a>
       </div>
 
       <!-- Bidder Experiences -->
       <div>
-        <h3 class="text-white font-bold text-sm sm:text-base mb-4" data-aos="fade-up">
+        <h3 class="text-white font-bold text-sm sm:text-base mb-4" data-aos="fade-down">
           {{__('app.biddt')}}
         </h3>
         <a
@@ -149,7 +149,7 @@
           target="_blank"
           class="inline-block bg-white text-[#00A36A] font-bold px-8 py-2 rounded-full
                  hover:bg-gray-100 transition"
-                 data-aos="flip-up">
+                 data-aos="fade-up">
           {{__('app.down')}}
         </a>
       </div>

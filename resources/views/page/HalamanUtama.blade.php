@@ -206,10 +206,10 @@
 
         <!-- TITLE -->
         <div class="text-center mb-14">
-            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#00A36A]" data-aos="flip-down">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#00A36A]" data-aos="fade-down">
                 {{__('app.scope')}}
             </h2>
-            <p class="mt-4 text-[#00A36A]/80 font-semibold" data-aos="flip-up">
+            <p class="mt-4 text-[#00A36A]/80 font-semibold" data-aos="fade-up">
                 {{ __('app.card_business') }}
             </p>
         </div>
@@ -232,10 +232,10 @@
 
                 <!-- CONTENT -->
                 <div class="p-6">
-                    <h3 class="text-xl font-extrabold text-[#00A36A] mb-2">
+                    <h3 class="text-xl font-extrabold text-[#00A36A] mb-2 select-none">
                         {{__('app.title')}}
                     </h3>
-                    <p class="text-sm font-semibold text-gray-600">
+                    <p class="text-sm font-semibold text-gray-600 select-none">
                         {{__('app.card_bio')}}
                     </p>
                 </div>
@@ -254,10 +254,10 @@
                 </div>
 
                 <div class="p-6">
-                    <h3 class="text-xl font-extrabold text-[#00A36A] mb-2">
+                    <h3 class="text-xl font-extrabold text-[#00A36A] mb-2 select-none">
                         {{__('app.hero_title')}}
                     </h3>
-                    <p class="text-sm font-semibold text-gray-600">
+                    <p class="text-sm font-semibold text-gray-600 select-none">
                         {{__('app.card_non')}}
                     </p>
                 </div>

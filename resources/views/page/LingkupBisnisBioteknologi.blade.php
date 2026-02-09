@@ -96,7 +96,7 @@
                     <h3 class="text-3xl md:text-5xl font-bold mb-4 md:mb-6" data-aos="fade-down">
                         {{ __('app.' . $key) }}
                     </h3>
-                    <p class="text-base md:text-2xl font-semibold leading-relaxed" data-aos="fade-down">
+                    <p class="text-base md:text-2xl font-semibold leading-relaxed" data-aos="fade-up">
                         {{ __('app.content_desc') }}
                     </p>
                 </div>

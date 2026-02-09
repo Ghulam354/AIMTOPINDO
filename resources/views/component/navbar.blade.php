@@ -53,7 +53,7 @@
                 <!-- BUSINESS -->
                 <div class="relative" x-data="{ open: false }" >
                     <button @click="open = !open" class="flex items-center gap-1">
-                        {{ __('app.business_area') }} <span>▾</span>
+                        {{ __('app.scope_of_work') }} <span>▾</span>
                     </button>
 
                     <div x-show="open" @click.outside="open = false" x-cloak

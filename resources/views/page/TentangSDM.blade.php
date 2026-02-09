@@ -85,7 +85,7 @@
 <section class="bg-white py-14 sm:py-20 overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
-    <h2 class="text-center text-xl sm:text-2xl md:text-3xl font-bold text-green-700 mb-8 sm:mb-10" data-aos="flip-up">
+    <h2 class="text-center text-xl sm:text-2xl md:text-3xl font-bold text-green-700 mb-8 sm:mb-10" data-aos="fade-up">
       {{ __('app.timt') }}
     </h2>
 

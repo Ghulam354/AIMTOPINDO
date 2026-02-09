@@ -112,10 +112,10 @@ return [
     operasional industri minyak dan gas, khususnya untuk perawatan peralatan,
     proses pengolahan, dan perlindungan sistem.',
 
-    'gtab1' => 'Pengolahan Air Limbah Pengeboran',
+    'gtab1' => 'Pengolahan Air Limbah Pengeboran Portabel',
     'gtab2' => 'Unit Desalinasi Bergerak',
     'gtab3' => 'Layanan Turn Around Pabrik',
-    'gtab4' => 'Layanan Filtrasi',
+    'gtab4' => 'Layanan Cairan Komplesi',
     'gtab5' => 'Rekayasa, Pengadaan & Konstruksi',
 
     'gtab1_title' => 'Pengolahan Air Limbah Pengeboran',
@@ -144,15 +144,15 @@ return [
     dengan teknologi untuk memanfaatkan mikroorganisme atau proses biologis
     dalam menghasilkan solusi yang efisien, ramah lingkungan, dan berkelanjutan.',
 
-    'tab_h2s'   => 'Penghilangan H₂S Mikroba',
+    'tab_h2s'   => 'Penghilangan Sulfur Mikroba',
     'tab_meor'  => 'Peningkatan Produksi Minyak Berbasis Mikroba',
-    'tab_mwt'   => 'Pengolahan Air Berbasis Mikroba',
+    'tab_mwt'   => 'Pengolahan Biologis Air Terproduksi',
     'tab_biof'  => 'Pupuk Hayati',
     'tab_biogas'=> 'Pemurnian Biogas',
 
-    'h2s_title'   => 'Penghilangan H₂S Mikroba',
+    'h2s_title'   => 'Penghilangan Sulfur Mikroba',
     'meor_title'  => 'Peningkatan Produksi Minyak Berbasis Mikroba',
-    'mwt_title'   => 'Pengolahan Air Berbasis Mikroba',
+    'mwt_title'   => 'Pengolahan Biologis Air Terproduksi',
     'biof_title'  => 'Pupuk Hayati',
     'biogas_title'=> 'Pemurnian Biogas',
 
@@ -205,7 +205,7 @@ return [
     Kota Bandung, Jawa Barat 40212',
 
     'about_us' => 'Tentang Kami',
-    'business_area' => 'Bidang Usaha',
+    'scope_of_work' => 'Lingkup Bisnis',
     'follow_us' => 'Ikuti Kami',
 
     'company_profile' => 'Profil Perusahaan',
