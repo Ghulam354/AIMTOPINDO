@@ -7,7 +7,7 @@
 
     <!-- Background Image -->
     <img
-        src="{{ asset('asset/galeri/lingkup_bisnis/biotechnology/microbial_water_treatment/wtp-menggung-pertamina-ep.jpg') }}"
+        src="{{ asset('asset/Galeri/Lingkup_Bisnis/Bioteknologi/microbial_water_treatment/wtp-menggung-pertamina-ep.jpg') }}"
         class="absolute inset-0 w-full h-full object-cover object-[50%_70%]"
         alt="Bioteknologi">
     <!-- Dark Overlay -->
@@ -23,26 +23,96 @@
     </div>
 </section>
 
-<section class="bg-[#00A36A] flex justify-center items-center" id="">
-    <div class="">
-        <div class="p-3">
-            <h1 class="text-4xl font-bold text-white text-center">Hubungi Kami</h1>
-            <div class="m-2 grid grid-cols-3 gap-3">
-                <!-- card -->
-                <div class="flex m-2 bg-white p-2 rounded-2xl w-[250px] ">
-                    <div class="flex justify-center items-center">
-                        <div class="icon w-[65px] h-[65px] rounded-xl bg-gray-200">
-                        </div>
-                    </div>
-                    <div class="title px-3 text-start flex items-center">
-                        <div>
-                            <h1 class="text-2xl font-bold text-[#00A36A]">Whatsapp</h1>
-                            <h1 class="text-lg font-light text-[#00A36A]">s2039270273</h1>
-                        </div>
-                    </div>
+<section class="bg-[#00A36A] py-16">
+    <div class="container mx-auto px-4">
+
+        <h1 class="text-4xl font-bold text-white text-center mb-12"
+            data-aos="fade-up">
+            Kontak
+        </h1>
+
+        <div class="flex flex-wrap justify-center gap-8">
+
+            <!-- Telepon -->
+            <a href="tel:0227305497"
+                class="bg-white w-64 rounded-2xl shadow-lg p-6 text-center
+               hover:scale-105 hover:shadow-2xl transition"
+                data-aos="flip-right">
+
+                <div class="w-24 h-24 mx-auto mb-4 rounded-full
+                    bg-[#00A36A]/10 flex items-center justify-center">
+
+                    <!-- Phone SVG -->
+                    <svg class="w-12 h-12 text-[#00A36A]" fill="none" stroke="currentColor" stroke-width="1.8"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 5a2 2 0 012-2h2.28a2 2 0 011.95 1.57l.57 2.29a2 2 0 01-.45 1.86l-1.27 1.27a16 16 0 006.36 6.36l1.27-1.27a2 2 0 011.86-.45l2.29.57A2 2 0 0121 16.72V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V5z" />
+                    </svg>
                 </div>
+
+                <h3 class="text-2xl font-extrabold text-[#00A36A]">
+                    Telepon
+                </h3>
+
+                <p class="text-[#00A36A] text-sm font-bold mt-1">
+                    (022) 7305497
+                </p>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:aimtopindonuansa@gmail.com"
+                class="bg-white w-64 rounded-2xl shadow-lg p-6 text-center
+               hover:scale-105 hover:shadow-2xl transition"
+                data-aos="fade-down">
+
+                <div class="w-24 h-24 mx-auto mb-4 rounded-full
+                    bg-[#00A36A]/10 flex items-center justify-center">
+
+                    <!-- Email SVG -->
+                    <svg class="w-12 h-12 text-[#00A36A]" fill="none" stroke="currentColor" stroke-width="1.8"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                </div>
+
+                <h3 class="text-2xl font-extrabold text-[#00A36A]">
+                    Email
+                </h3>
+
+                <p class="text-[#00A36A] text-sm font-bold mt-1 break-all">
+                    aimtopindonuansa@gmail.com
+                </p>
+            </a>
+
+            <!-- Fax -->
+            <div class="bg-white w-64 rounded-2xl shadow-lg p-6 text-center
+                hover:scale-105 hover:shadow-2xl transition"
+                data-aos="flip-left">
+
+                <div class="w-24 h-24 mx-auto mb-4 rounded-full
+                    bg-[#00A36A]/10 flex items-center justify-center">
+
+                    <!-- Fax SVG -->
+                    <svg class="w-12 h-12 text-[#00A36A]" fill="none" stroke="currentColor" stroke-width="1.8"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6z" />
+                    </svg>
+                </div>
+
+                <h3 class="text-2xl font-extrabold text-[#00A36A]">
+                    Fax
+                </h3>
+
+                <p class="text-[#00A36A] text-sm font-bold mt-1">
+                    0227313208
+                </p>
             </div>
+
         </div>
+
+
     </div>
 </section>
 

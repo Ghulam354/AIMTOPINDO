@@ -21,6 +21,7 @@ Route::get('/HubungiKami',[WebController::class,'hubungikami']);
 Route::post('/HubungiKami', [ContactController::class, 'kirim'])
     ->name('hubungi.kami.kirim');
 Route::get('/Galeri',[WebController::class,'Galeri']);
+Route::get('/GaleriV2',[WebController::class,'Galeri2'])->name('GaleriV2');
 
 Route::get('/lang/{locale}', function ($locale) {
     if (!in_array($locale, ['id', 'en'])) abort(400);

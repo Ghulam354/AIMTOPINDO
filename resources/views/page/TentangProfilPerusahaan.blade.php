@@ -117,41 +117,102 @@
   </div>
 </section>
 
-<!-- DOWNLOAD PORTFOLIO -->
+<!-- binder and cotract history -->
 <section class="bg-[#00A36A] py-10 sm:py-12">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
 
-      <!-- Contract Experiences -->
+      {{-- ================= CONTRACT ================= --}}
       <div>
-        <h3 class="text-white font-bold text-sm sm:text-base mb-4"
+        <h3 class="text-white font-bold text-sm sm:text-base mb-4 text-center"
           data-aos="fade-down">
-          {{__('app.condt')}}
+          {{ __('app.condt') }}
         </h3>
-        <a
-          href="/asset/portfolio/Contract-Experiences-PT-ANK-Portfolio.pdf"
-          target="_blank"
-          class="inline-block bg-white text-[#00A36A] font-bold px-8 py-2 rounded-full
-                 hover:bg-gray-100 transition"
-          data-aos="fade-up">
-          {{__('app.down')}}
-        </a>
+
+        <div class="swiper contractSwiper">
+          <div class="swiper-wrapper">
+
+            @foreach ($contractImages as $img)
+            <div class="swiper-slide">
+              <a href="{{ asset('asset/portfolio/contract/'.$img) }}"
+                data-fancybox="contract"
+                data-caption="{{ __('app.contract_title') }}"
+                class="group relative block rounded-xl overflow-hidden shadow-md">
+
+                <!-- IMAGE -->
+                <img
+                  src="{{ asset('asset/portfolio/contract/'.$img) }}"
+                  class="w-full h-[420px] object-contain transition duration-300"
+                  alt="Contract Portfolio">
+
+                <!-- OVERLAY -->
+                <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+
+                <!-- CAPTION -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <h3
+                    class="text-white text-xl font-bold tracking-wide
+               opacity-0 translate-y-3
+               group-hover:opacity-100 group-hover:translate-y-0
+               transition duration-300">
+                    {{ __('app.contract_title') }}
+                  </h3>
+                </div>
+
+              </a>
+            </div>
+            @endforeach
+
+          </div>
+        </div>
       </div>
 
-      <!-- Bidder Experiences -->
+      {{-- ================= BIDDER ================= --}}
       <div>
-        <h3 class="text-white font-bold text-sm sm:text-base mb-4" data-aos="fade-down">
-          {{__('app.biddt')}}
+        <h3 class="text-white font-bold text-sm sm:text-base mb-4 text-center"
+          data-aos="fade-down">
+          {{ __('app.biddt') }}
         </h3>
-        <a
-          href="/asset/portfolio/Bidder-Experiences-PT-ANK-Portfolio.pdf"
-          target="_blank"
-          class="inline-block bg-white text-[#00A36A] font-bold px-8 py-2 rounded-full
-                 hover:bg-gray-100 transition"
-                 data-aos="fade-up">
-          {{__('app.down')}}
-        </a>
+
+        <div class="swiper bidderSwiper">
+          <div class="swiper-wrapper">
+
+            @foreach ($bidderImages as $img)
+            <div class="swiper-slide">
+              <a href="{{ asset('asset/portfolio/bidder/'.$img) }}"
+                data-fancybox="bidder"
+                data-caption="{{ __('app.bidder_title') }}"
+                class="group relative block rounded-xl overflow-hidden shadow-md">
+
+                <!-- IMAGE -->
+                <img
+                  src="{{ asset('asset/portfolio/bidder/'.$img
+                  ) }}"
+                  class="w-full h-[420px] object-contain transition duration-300"
+                  alt="Bidder Portfolio">
+
+                <!-- OVERLAY -->
+                <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+
+                <!-- CAPTION -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <h3
+                    class="text-white text-xl font-bold tracking-wide
+               opacity-0 translate-y-3
+               group-hover:opacity-100 group-hover:translate-y-0
+               transition duration-300">
+                    {{ __('app.bidder_title') }}
+                  </h3>
+                </div>
+
+              </a>
+            </div>
+            @endforeach
+
+          </div>
+
+        </div>
       </div>
 
     </div>
@@ -159,31 +220,55 @@
   </div>
 </section>
 
-
 <!-- KEGIATAN -->
-<section class="bg-white py-14 sm:py-20 overflow-hidden" >
+<section class="bg-white py-14 sm:py-20 overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
     <h2 class="text-center text-xl sm:text-2xl md:text-3xl font-bold text-green-700 mb-8 sm:mb-10">
-      {{__('app.kegt')}}
+      {{ __('app.kegt') }}
     </h2>
 
-    <div class="swiper imageSwiper overflow-hidden">
+    <div class="swiper imageSwiper1 overflow-hidden">
       <div class="swiper-wrapper items-center">
 
-        @foreach ($kegiatan as $image)
+        @foreach ($kegiatan as $item)
         <div class="swiper-slide">
-          <div class="w-full h-[200px] sm:h-[240px] md:h-[260px] lg:h-[300px] overflow-hidden rounded-xl shadow-lg">
-            <img
-              src="{{ asset($image) }}"
-              class="w-full h-full object-cover">
-          </div>
+          <a
+            href="{{ asset($item['img']) }}"
+            data-fancybox="kegiatan"
+            data-caption="{{ __($item['title_key']) }}"
+            class="group block">
+
+            <div class="relative w-full h-[200px] sm:h-[240px] md:h-[260px] lg:h-[300px]
+                        overflow-hidden rounded-xl shadow-lg">
+
+              <!-- IMAGE -->
+              <img
+                src="{{ asset($item['img']) }}"
+                class="w-full h-full object-cover transition-transform duration-500
+                       group-hover:scale-110">
+
+              <!-- HOVER TITLE -->
+              <div
+                class="absolute inset-0 bg-black/60 opacity-0
+                       group-hover:opacity-100 transition
+                       flex items-end p-4">
+
+                <p class="text-white text-sm font-semibold">
+                  {{ __($item['title_key']) }}
+                </p>
+              </div>
+
+            </div>
+          </a>
         </div>
         @endforeach
+
       </div>
     </div>
 
   </div>
 </section>
+
 
 @endsection

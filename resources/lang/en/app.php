@@ -1,320 +1,299 @@
 <?php
 
 return [
-    // 
-    'card_bio' => 'Microbiological solutions for environmental and industrial applications',
-    'card_non' => 'Non-chemical process technology solutions',
-    'card_gas' => 'Professional services for the oil and gas industry',
 
-    'card_business' => 'The focus of the services and solutions we develop',
-    // Home Page
-    'homeT' => 'A Research, Technology Development, and Technical Services Company Delivering Valuable and Reliable Solutions',
+    /*
+    |--------------------------------------------------------------------------
+    | Portfolio
+    |--------------------------------------------------------------------------
+    */
+    'bidder_title'   => 'Tender Experience',
+    'contract_title' => 'Contract Experience',
+
+    /*
+    |--------------------------------------------------------------------------
+    | Business Scope Cards
+    |--------------------------------------------------------------------------
+    */
+    'card_bio'      => 'Microbiological solutions for environmental and industrial applications',
+    'card_non'      => 'Chemical-free process technology',
+    'card_gas'      => 'Professional oil & gas industrial services',
+    'card_business' => 'Our core services and developed solutions',
+
+    /*
+    |--------------------------------------------------------------------------
+    | Home Page
+    |--------------------------------------------------------------------------
+    */
+    'homeT'   => 'A Research, Technology Development & Technical Services Company Delivering the Best Solutions and Benefits',
     'button1' => 'Learn More',
+
     'aboutT' => 'About Us',
-    'aboutS' => 'PT Aimtopindo Nuansa Kimia is a process technology and engineering company
-            established in 1995 in Bandung, Indonesia. We specialize in technology research,
-            industrial process solutions, and technical services for various sectors,
-            including oil & gas, energy, manufacturing, and biotechnology.',
+    'aboutS' => 'PT Aimtopindo Nuansa Kimia is a process technology and engineering company established in 1995 in Bandung, Indonesia. We specialize in technology research, industrial process solutions, and technical services across oil & gas, energy, manufacturing, and biotechnology sectors.',
 
-    // HSE Policy
+    /*
+    |--------------------------------------------------------------------------
+    | HSE
+    |--------------------------------------------------------------------------
+    */
     'HSET' => 'HSE Policy',
-    'HSES' => 'PT AIMTOP INDO NUANSA KIMIA is committed to implementing
-            Health, Safety, and Environmental (HSE) programs
-            across all operational areas.',
-    'CerT' => 'HSE Policy Certification',
-
-    // Partnership
+    'HSES' => 'PT Aimtopindo Nuansa Kimia is committed to implementing Occupational Health, Safety, and Environmental (HSE) programs across all operational activities.',
+    'CerT' => 'HSE Policy Certificate',
     'Work' => 'PARTNERSHIP',
 
+    'isoC' => 'ISO Certificate',
+    'HSEP' => 'HSE Policy',
 
-    /* ==============================
-     * COMPANY PROFILE
-     * ============================== */
-
-    // HERO
+    /*
+    |--------------------------------------------------------------------------
+    | Company Profile
+    |--------------------------------------------------------------------------
+    */
     'prot' => 'Company Profile',
     'pros' => 'Our Company Background',
 
-    // ABOUT US
     'tent' => 'About Us',
-    'tets' => 'Aimtop (PT Aimtopindo Nuansa Kimia) is a technology-driven company based on research and innovation,
-    located in Bandung, West Java. We focus on industrial solutions, particularly in Oil & Gas,
-    process technology development, manufacturing, and engineering services (EPC).',
+    'tets' => 'Aimtop (PT Aimtopindo Nuansa Kimia) is a research and innovation-based technology company in Bandung, West Java, focusing on industrial solutions in oil & gas, process technology development, manufacturing, and EPC services.',
 
-    // VISION & MISSION
     'vist' => 'Vision',
-    'viss' => 'To become a leading R&D company that drives Indonesia’s technological independence.',
+    'viss' => 'To become a leading research and development company supporting Indonesia’s technological independence.',
 
     'mist' => 'Mission',
-    'miss' => 'Mastery and continuous development of Indonesia’s natural resource process technologies.',
+    'miss' => 'To master and develop process technologies for optimal utilization of Indonesia’s natural resources.',
 
-    // HISTORY & ADVANTAGES
     'sejt' => 'History',
     'sejs' => 'PT Aimtopindo Nuansa Kimia was established in 1995 in Bandung.',
 
-    'keut' => 'Advantages',
-    'keus' => 'Extensive experience, well-equipped facilities, and a competent engineering team.',
+    'keut' => 'Strengths',
+    'keus' => 'Experienced, well-equipped facilities, and supported by competent engineers.',
 
-    // TECHNOLOGY DEVELOPMENT
     'tdct' => 'Technology Development Concept',
 
-    // PORTFOLIO & CLIENTS
     'portt' => 'Portfolio',
-    'ports' => 'A portfolio of research and process-technology-based projects.',
+    'ports' => 'Research and process-based technology project portfolio.',
 
     'klit' => 'Clients',
-    'klis' => 'National and international clients across various industrial sectors.',
+    'klis' => 'National and international clients from various industries.',
 
-    // DOWNLOAD
-    'condt' => 'Contract Experiences – PT Aimtopindo Nuansa Kimia Portfolio',
-    'biddt' => 'Bidder Experiences – PT Aimtopindo Nuansa Kimia Portfolio',
-    'down'  => 'Download Here',
+    'condt' => 'Contract Experience – Portfolio of PT Aimtopindo Nuansa Kimia',
+    'biddt' => 'Tender Experience – Portfolio of PT Aimtopindo Nuansa Kimia',
 
-    // ACTIVITIES
+    'down' => 'Download Here',
+
+    /*
+    |--------------------------------------------------------------------------
+    | Activities
+    |--------------------------------------------------------------------------
+    */
     'kegt' => 'Activities',
+    'kegiatan' => [
+        'fire_drill'           => 'Fire Drill & Safety Training',
+        'training'             => 'Employee Training Program',
+        'Fabrikasi'            => 'Fabrication',
+        'Lab'                  => 'Laboratory',
+        'Operation_Maintence'  => 'Operation and Maintenance',
+    ],
 
-
-    /* ==============================
-     * HUMAN RESOURCES
-     * ============================== */
-
-    // HERO
+    /*
+    |--------------------------------------------------------------------------
+    | Human Resources
+    |--------------------------------------------------------------------------
+    */
     'sdmt' => 'Human Resources',
     'sdms' => 'Our Human Resources',
 
-    // HR EXCELLENCE
     'kompt' => 'Competent',
-    'komps' => 'Professionals with strong expertise, experience, and a high work ethic.',
+    'komps' => 'Professional individuals with expertise, experience, and strong work ethics.',
 
     'proft' => 'Professional',
-    'profs' => 'Highly competent, ethical, and committed in carrying out responsibilities.',
+    'profs' => 'Competent, integrity-driven, and committed to responsibility.',
 
-    'sert' => 'Certification',
-    'sers' => 'Certified professionals with high competency standards.',
+    'sert' => 'Certified',
+    'sers' => 'Professionals certified with high competency standards.',
 
     'bert' => 'Experienced',
-    'bers' => 'Proven track records and technical expertise for maximum contribution.',
+    'bers' => 'Proven track record and technical expertise for maximum contribution.',
 
-    // ORGANIZATION
     'orgt' => 'Organizational Structure',
     'timt' => 'Our Team',
 
+    // foto tim kami
 
-    /* ==============================
-     * NON CHEMICAL PROCESSING TECHNOLOGY
-     * ============================== */
-
-    // HERO
+    /*
+    |--------------------------------------------------------------------------
+    | Non Chemical Technology
+    |--------------------------------------------------------------------------
+    */
     'hero_sub'   => 'Scope of Work',
-    'hero_title' => 'Non Chemical Processing Technology',
+    'hero_title' => 'Non-Chemical Process Technology',
 
-    // DESCRIPTION
-    'desc' => 'Non Chemical Processing Technology is a process technology that operates without the use of chemicals,
-    utilizing physical, biological, or mechanical methods to improve efficiency,
-    reduce environmental impact, and support sustainable operations.',
+    'desc' => 'Non-Chemical Process Technology operates without chemical additives, utilizing physical, biological, or mechanical methods to improve efficiency, reduce environmental impact, and support sustainable operations.',
 
-    // TAB BUTTON
     'tab1' => 'Activated Carbon Production',
     'tab2' => 'CO₂ Removal',
     'tab3' => 'Carbon Capture & Utilization',
 
-    // TAB CONTENT
     'tab1_title' => 'Activated Carbon Production',
-    'tab1_sub'   => 'Carbon Activation Process, High Surface Area Adsorbent, and Purification Media',
-    'tab1_desc'  => 'Our activated carbon production technology is designed to produce high adsorption capacity carbon
-    to improve purification efficiency in a sustainable manner.',
+    'tab1_sub'   => 'Carbon Activation Process, High Surface Area Adsorbent & Purification Media',
+    'tab1_desc'  => 'Our activated carbon production technology delivers high adsorption capacity for sustainable purification processes.',
 
     'tab2_title' => 'CO₂ Removal',
     'tab2_sub'   => 'Carbon Dioxide Separation & Gas Purification System',
-    'tab2_desc'  => 'Our CO₂ removal technology effectively reduces carbon dioxide levels,
-    is environmentally friendly, and tailored to industrial requirements.',
+    'tab2_desc'  => 'Our CO₂ removal technology effectively reduces carbon dioxide levels in an environmentally friendly manner.',
 
     'tab3_title' => 'Carbon Capture & Utilization',
-    'tab3_sub'   => 'Carbon Capture System & Utilization Process',
-    'tab3_desc'  => 'Our CCU technology captures carbon and reutilizes it
-    as a valuable resource to support industrial sustainability.',
+    'tab3_sub'   => 'Carbon Capture & Reuse System',
+    'tab3_desc'  => 'Our CCU technology captures carbon emissions and converts them into valuable resources for sustainable industry.',
 
+    /*
+    |--------------------------------------------------------------------------
+    | Oil & Gas Services
+    |--------------------------------------------------------------------------
+    */
+    'ghero_title' => 'Oil & Gas Services',
 
-    /* ==============================
-     * GAS & OIL SERVICES
-     * ============================== */
+    'gdesc' => 'Oil & Gas Services provide products and technical solutions supporting operational maintenance, processing, and system protection.',
 
-    // HERO
-    'ghero_sub'   => 'Scope of Work',
-    'ghero_title' => 'Gas & Oil Services',
-
-    // DESCRIPTION
-    'gdesc' => 'Gas & Oil Services provide products and technical solutions that support
-    oil and gas industry operations, particularly in maintenance,
-    processing, and asset protection.',
-
-    // TAB BUTTON
-    'gtab1' => 'Portable Drilling Waste Water Treatment',
-    'gtab2' => 'Mobile Desalination Plant',
-    'gtab3' => 'Plant Turn Around Service',
-    'gtab4' => 'Completion fluid Service',
-    'gtab5' => 'Engineering, Procurement & Construction',
-
-    // TAB CONTENT
-    'gtab1_title' => 'Portable Drilling Waste Water Treatment',
-    'gtab1_sub'   => 'Oil & Solid Separation, Chemical and Biological Treatment, and Water Reuse System',
-    'gtab1_desc'  => 'A drilling wastewater treatment system designed to meet environmental standards
-    and enable sustainable water reuse.',
-
-    'gtab2_title' => 'Mobile Desalination Plant',
-    'gtab2_sub'   => 'Portable Desalination & Reverse Osmosis System',
-    'gtab2_desc'  => 'A fast and flexible clean water supply solution for remote areas.',
-
-    'gtab3_title' => 'Plant Turn Around Service',
-    'gtab3_desc'  => 'Optimization, inspection, and maintenance services for industrial plants.',
-
-    'gtab4_title' => 'Pleasure fluid Service fluid Service',
-    'gtab4_desc'  => 'Advanced filtration systems for industrial water and fluid applications.',
-
+    
+    /* ================= TAB 1 ================= */
+    'gtab1_title' => 'Portable Drilling Wastewater Treatment',
+    'gtab1_sub' => 'Integrated Drilling Wastewater Treatment Solution',
+    'gtab1_desc' => 'We provide advanced drilling wastewater treatment services designed to minimize environmental impact, improve operational efficiency, and ensure full compliance with oil and gas industry safety and regulatory standards.',
+    
+    /* ================= TAB 2 ================= */
+    'gtab2_title' => 'Mobile Desalination Unit',
+    'gtab2_sub' => 'Mobile Seawater and Brackish Water Treatment Unit',
+    'gtab2_desc' => 'Portable desalination systems designed to supply clean water in remote locations, project sites, and industrial facilities with high efficiency and flexible installation.',
+    
+    /* ================= TAB 3 ================= */
+    'gtab3_title' => 'Plant Turnaround Services',
+    'gtab3_sub' => 'Industrial Facility Optimization and Maintenance',
+    'gtab3_desc' => 'Comprehensive plant turn around services including inspection, repair, and system upgrades to ensure operational reliability, workplace safety, and optimal production performance.',
+    
+    /* ================= TAB 4 ================= */
+    'gtab4_title' => 'Filtration Services',
+    'gtab4_sub' => 'High-Precision Industrial Filtration Solutions',
+    'gtab4_desc' => 'We provide filtration systems for particle separation, fluid purification, and process quality enhancement in accordance with industry standards and specific client requirements.',
+    
+    /* ================= TAB 5 ================= */
     'gtab5_title' => 'Engineering, Procurement & Construction',
-    'gtab5_desc'  => 'Integrated EPC solutions for oil and gas industry projects.',
+    'gtab5_sub' => 'Integrated and Professional EPC Services',
+    'gtab5_desc' => 'Engineering, Procurement, and Construction (EPC) services covering technical design, material procurement, and project construction with international quality and safety standards.',
 
-
-    /* ==============================
-     * BIOTECHNOLOGY
-     * ============================== */
-
-    'scope' => 'Scope of Work',
+    /*
+    |--------------------------------------------------------------------------
+    | Biotechnology
+    |--------------------------------------------------------------------------
+    */
     'title' => 'Biotechnology',
 
-    'ndesc' => 'Biotechnology applies biological science and technology
-    to utilize microorganisms and biological processes
-    for efficient, environmentally friendly, and sustainable solutions.',
+    'ndesc' => 'Biotechnology is the field of biology that involves the use of living organisms, their parts such as cells or enzymes, or biological systems to produce goods and services for the improvement of human welfare.',
+
+    'desc_tab_h2s' => 'Microbial technology for effective, safe, and environmentally friendly removal of H2S in oil and gas industrial processes.',
+    'desc_tab_meor' => 'Microbial Enhanced Oil Recovery (MEOR) method to increase oil production through controlled biological activity of microorganisms.',
+    'desc_tab_mwt' => 'Microorganism-based water treatment system designed to improve wastewater quality and meet environmental standards.',
+    'desc_tab_biof' => 'Eco-friendly biofertilizer products that enhance soil fertility and support sustainable agricultural productivity.',
+    'desc_tab_biogas' => 'Biogas purification technology to produce clean, efficient, and economically valuable energy.',
 
     'tab_h2s'    => 'Microbial Sulfur Removal',
     'tab_meor'   => 'Microbial Enhanced Oil Recovery',
-    'tab_mwt'    => 'Microbial Produce Water Treatment',
+    'tab_mwt'    => 'Biological Produced Water Treatment',
     'tab_biof'   => 'Bio Fertilizer',
     'tab_biogas' => 'Biogas Purification',
 
-    'h2s_title'    => 'Microbial Sulfur Removal',
-    'meor_title'   => 'Microbial Enhanced Oil Recovery',
-    'mwt_title'    => 'Microbial Water Treatment',
-    'biof_title'   => 'Bio Fertilizer',
-    'biogas_title' => 'Biogas Purification',
-
-    'content_desc' => 'Biotechnology solutions based on selected microorganisms
-    to improve industrial efficiency,
-    enhance sustainability, and reduce environmental impact.',
-
-
-    /* ==============================
-     * CONTACT
-     * ============================== */
-
+    /*
+    |--------------------------------------------------------------------------
+    | Contact
+    |--------------------------------------------------------------------------
+    */
     'htitle'   => 'Contact Us',
-    'subtitle' => 'Address and Communication Information of AIMTOP INDO',
+    'subtitle' => 'AIMTOPINDO Address & Communication Information',
 
-    'address_title' => 'AIMTOP INDO Address',
-    'address_hint'  => 'Click to view location details',
-
-    'phone' => 'Phone',
-    'email' => 'Email',
-
-    'form_section_title'    => 'Collaboration Form',
-    'form_section_subtitle' => 'Send Collaboration Requests and Suggestions',
-
-    'form_title'   => 'Collaboration Form',
-    'label_name'   => 'Full Name',
-    'label_phone'  => 'Phone Number',
-    'label_email'  => 'Email',
-    'label_message' => 'Message',
+    'address_title' => 'AIMTOPINDO Address',
+    'phone'         => 'Phone',
+    'email'         => 'Email',
 
     'submit'  => 'Send Message',
-    'success' => 'Your message has been sent successfully. Thank you for contacting us.',
+    'success' => 'Your message has been successfully sent. Thank you for contacting us.',
 
-
-    /* ==============================
-     * GALLERY
-     * ============================== */
-
+    /*
+    |--------------------------------------------------------------------------
+    | Gallery
+    |--------------------------------------------------------------------------
+    */
     'ttitle'    => 'Gallery',
     'tsubtitle' => 'Company Documentation Collection',
+    'Kategori' => 'Category',
+    'awards'        => 'Awards',
+    'certificateHSE' => 'HSE Certificates',
+    'facilities'    => 'Facilities',
+    'csr'           => 'Corporate Social Responsibility',
 
-    'awards'     => 'Awards',
-    'certificateHSE'=> 'Certificate HSE',
-    'facilities' => 'Facilities',
-    'csr'        => 'Corporate Social Responsibility',
+    /*
+    |--------------------------------------------------------------------------
+    | Footer
+    |--------------------------------------------------------------------------
+    */
+    // Address
+    'address_full' => 'PT. Aimtopindo Nuansa Kimia, Komp. Perkantoran Puteraco Gading Regency Kav A II No. 10, Jl. Soekarno Hatta, Cisaranten Endah, Bandung, Kota Bandung, Jawa Barat 40212',
+    'about_us'       => 'About Us',
+    'business_area'  => 'Business Area',
+    'follow_us'      => 'Follow Us',
+    'gallery'        => 'Gallery',
+    'contact'        => 'Contact Us',
 
-    'award_default'    => 'Award',
-    'facility_default' => 'Facility',
-    'csr_default'      => 'CSR',
+    'lang_btn' => 'EN',
 
+    /*
+    |--------------------------------------------------------------------------
+    | Galery v2
+    |--------------------------------------------------------------------------
+    */
+    'Menampilkan_semua' => 'Shows all ',
+    'photos' => 'All Photos',
+    'Semua_foto' => 'Photos',
+    // Konten 
+    'Penghargaan' => 'Award',
+    'Publikasi' => 'Publication',
+    'Kegiatan_Eksternal' => 'External Activity',
+    'Kegiatan_Internal' => 'Internal Activity',
+    'Fasilitas' => 'Facility',
 
-    /* ==============================
-     * FOOTER
-     * ============================== */
-
-    // Address (as shown in footer)
-    'address_full' => 'Puteraco Gading Regency Office Complex Kav A II No. 10, 
-    Jl. Soekarno Hatta, Cisaranten Endah, Bandung, 
-    Bandung City, West Java 40212, Indonesia',
-
-    // Section titles
-    'about_us' => 'About Us',
-    'scope_of_work' => 'Scope Of Work',
-    'follow_us' => 'Follow Us',
-
-    // About Us
-    'company_profile' => 'Company Profile',
-    'human_resource' => 'Human Resources',
-
-    // Business Area
-    'biotechnology' => 'Biotechnology',
-    'non_chemical' => 'Non-Chemical Processing Technology',
-    'gas_oil' => 'Gas & Oil Services',
-
-    // Footer links
-    'gallery' => 'Gallery',
-    'contact' => 'Contact Us',
-
-    // Follow Us
-    'email' => 'Email',
-    'email_value' => 'aimtopindok@gmail.com',
-
-    'linkedin' => 'LinkedIn',
-    'linkedin_value' => 'PT Aimtopindo Nuansa Kimia',
-
-    'youtube' => 'YouTube',
-    'youtube_value' => 'AIMTOP Indo Nuansa Kimia',
-
-    // Copyright
-    'copyright' => '© AIMTOP INDO Nuansa Kimia. All rights reserved.',
+    // Awards 
+    'best_hsse_performance_pertamina' => 'Best HSSE Performance Award – Pertamina EP CPP DMF',
+    'presentasi_biosurfaktan_iatmi_2019' => 'Bio-surfactant Microbial EOR Technology Presentation – IATMI 2019',
+    'spe_2015' => 'SPE Award 2015',
+    'rintisan_teknologi_2018' => 'Technology Pioneer Award 2018',
+    'rintisan_teknologi_2016' => 'Technology Pioneer Award 2016',
+    'skk_migas_2019' => 'SKK Migas Award 2019',
+    'eorlab_2022' => '2nd Place EORLAB Innovation Certificate – Ministry of Energy 2022',
+    'rintisan_industri_2016' => 'Industrial Technology Pioneer Award 2016',
+    'rintisan_industri_2018' => 'Industrial Technology Pioneer Award 2018',
 
 
-    /* ==============================
-     * NAVIGATION
-     * ============================== */
+    // Publikasi 
+    'Best_Performance_HSSE_Contractor' => 'Best Performance HSSE Contractor',
+    'KerjaSamaInstitut_Pendidikan' => 'Collaboration with Educational Institutions',
+    'KerjaSamaWithBRIN' => 'Collaboration with BRIN',
+    'KerjaSamaWithPertaminaGE' => 'Collaboration with Pertamina Geothermal Energy',
+    'PB_Workshop-Production-Enhancement-Technology-SKK-Migas-2019' => 'Production Enhancement Technology Workshop – SKK Migas 2019',
+    'Penghargaan_Ganesa_Widya_Jasa_Utama' => 'Ganesa Widya Jasa Utama Award',
+    'Photo_2nd_PlaceEORLAB_Innovation_KementrianESDM_2022' => '2nd Place – EORLAB Innovation Ministry of Energy and Mineral Resources 2022',
+    'Photo_KerjaSamaWith_PtPertaminaEP' => 'Collaboration with PT Pertamina EP',
+    'PhotoKerjasamaWithPtThorchon' => 'Collaboration with PT Thorchon',
 
-    'nabout'        => 'About Us',
-    'about_profile' => 'Company Profile',
-    'about_hr'     => 'Human Resources',
-
-    'business' => 'Business Area',
-    'bio'      => 'Biotechnology',
-    'nonchem'  => 'Non Chemical Processing Technology',
-    'gasoil'   => 'Gas & Oil Services',
-
-    'ngallery' => 'Gallery',
-    'ncontact' => 'Contact Us',
-
-    'lang_btn' => 'ID',
-
-    /* ==============================
-     * NAVIGATION
-     * ============================== */ 
-    'naddress' => 'Address',
-    'fol' => 'Follow Us',
-
-    /* ==============================
-     * FOOTER
-     * ============================== */ 
-    'naddress' => 'Address',
-    'fol' => 'Follow Us',
-
+    // External Activity 
+    'Forum_Teknologi_Dan_Bisnis_2025' => 'Technology Day and Business Forum 2025',
+    'HSSE_Contractor_Communication_Forum_2025_PTPertaminaCepu_Zona11_November_2025' => 'HSSE Contractor Communication Forum 2025 PT Pertamina Cepu Zone 11 – November 2025',
+    'HSSE_Communication_Forum_2025_PTPertaminaEPZona13_13Nov' => 'HSSE Communication Forum PT Pertamina EP Zona 13 13 November 2025',
+    'Kolaborasi_di_Bidang_Pendidikan_(ITB)' => 'Collaboration in Education (ITB)',
+    'Kolaborasi_di_Bidang_Pendidikan_(TELKOM)' => 'Collaboration in Education (TELKOM)',
+    'Kontribusi_SSB_di_Al_Azhar' => 'SSB Contribution to Al Azhar',
+    'Penanaman_Pohon' => 'Tree Planting',
+    'Rehabilitas_Korban_Bencana' => 'Natural Disaster Relief Rehabilitation',
+    'Implementasi_Bio' => 'Bio Implementation',
+    'TEAM' => 'Team Work',
+    'Basic_Fire_Fighting' => 'Basic Fire Fighting',
+    'Confined_Space' => 'Confined Space',
+    'Pengecekan_Kesehatan' => 'Health Check',
 ];

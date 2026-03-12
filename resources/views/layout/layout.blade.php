@@ -8,6 +8,10 @@
     <title>@yield('title') - AIMTOPINDO NUANSA KIMIA</title>
     <!-- favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('/asset/icon/favicon.ico') }}">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <!-- Tailwind CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- swiper js -->
@@ -16,12 +20,17 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!-- ALPINE JS -->
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
-    <!-- Font Google -->
-    <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
-    <!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
-    <!-- <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet"> -->
-    <!-- style -->
+    <!-- Fancy Box -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
     <style>
+        .poppins {
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
         body::-webkit-scrollbar {
             width: 3px;
             height: 8px;
@@ -75,11 +84,17 @@
             font-style: normal;
         }
     </style>
+    <style>
+        [x-cloak] {
+            display: none !important;
+        }
+    </style>
+
 
 
 </head>
 
-<body class="m-0 p-0 overflow-x-hidden montserrat">
+<body class="m-0 p-0 overflow-x-hidden poppins">
     <header
         x-data="{ mobileOpen: false, scrolled: false }"
         @scroll.window="scrolled = window.scrollY > 30"
@@ -97,7 +112,10 @@
         @include('component.footer')
     </footer>
 
-    @include('component.priviewimg')
+
+    <!-- Fancybox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
 
     <!-- Alpine JS (WAJIB untuk preview image) -->
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -108,166 +126,54 @@
     <!-- AOS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-    <!-- INIT AOS -->
+    <script src="{{ asset('js/swiper_custom.js') }}"></script>
+    <script src="{{ asset('js/aos_custom.js') }}"></script>
+    <script src="{{ asset('js/app.js') }}"></script>
+
     <script>
-        AOS.init({
-            duration: 900,
-            easing: 'ease-out-cubic'
-        });
-    </script>
+        Fancybox.bind("[data-fancybox='hse'] , [data-fancybox='iso'] , [data-fancybox='gallery'], [data-fancybox='contract'], [data-fancybox='bidder'], [data-fancybox='kegiatan'], [data-fancybox='tim-kami'],[data-fancybox='certificates']", {
+            Thumbs: {
+                autoStart: true,
+            },
 
-    <!-- SWIPER INIT -->
-    <script>
-        let currentLang = 'id';
+            Toolbar: {
+                display: {
+                    left: ["infobar"],
+                    middle: [],
+                    right: ["zoom", "slideshow", "fullscreen", "close"],
+                },
+            },
 
-        function toggleLanguage() {
-            document.querySelectorAll('.lang').forEach(el => {
-                el.textContent = currentLang === 'id' ?
-                    el.dataset.en :
-                    el.dataset.id;
-            });
+            Carousel: {
+                infinite: false,
+            },
 
-            currentLang = currentLang === 'id' ? 'en' : 'id';
-            event.target.textContent = currentLang === 'id' ? 'EN' : 'ID';
-        }
+            Image: {
+                zoom: true,
+            },
 
-        new Swiper(".certificateSwiper", {
-            slidesPerView: 3,
-            centeredSlides: true,
-            spaceBetween: 30,
-            loop: true,
-            grabCursor: true,
-            speed: 800,
-            autoplay: {
-                delay: 2500,
-                disableOnInteraction: false,
+            caption: function(fancybox, carousel, slide) {
+                return `${slide.index + 1} of ${carousel.slides.length}<br>${slide.caption || ""}`;
             },
         });
 
-        new Swiper(".partnerSwiper1", {
-            loop: true,
-            grabCursor: true,
-            speed: 5000,
-            spaceBetween: 16,
-            autoplay: {
-                delay: 0,
-                disableOnInteraction: false,
+        
+
+        Fancybox.bind("[data-fancybox]", {
+            Thumbs: {
+                autoStart: true,
             },
-            breakpoints: {
-                0: {
-                    slidesPerView: 3
+            Toolbar: {
+                display: {
+                    left: ["infobar"],
+                    middle: [],
+                    right: ["zoom", "slideshow", "fullscreen", "close"],
                 },
-                640: {
-                    slidesPerView: 4
-                },
-                1024: {
-                    slidesPerView: 5
-                },
+            },
+            Carousel: {
+                infinite: false,
             },
         });
-
-        new Swiper(".partnerSwiper2", {
-            loop: true,
-            grabCursor: true,
-            speed: 5000,
-            spaceBetween: 16,
-            autoplay: {
-                delay: 0,
-                disableOnInteraction: false,
-                reverseDirection: true,
-            },
-            breakpoints: {
-                0: {
-                    slidesPerView: 3
-                },
-                640: {
-                    slidesPerView: 4
-                },
-                1024: {
-                    slidesPerView: 5
-                },
-            },
-        });
-
-        new Swiper(".mySwiper3", {
-            slidesPerView: 1,
-            spaceBetween: 24,
-            centeredSlides: true,
-            loop: true,
-            scrollbar: {
-                el: ".swiper-scrollbar",
-                hide: true,
-            },
-            speed: 3500,
-            autoplay: {
-                delay: 0,
-                disableOnInteraction: false,
-                reverseDirection: true,
-            }
-        });
-
-        new Swiper(".imageSwiper", {
-            loop: true,
-            centeredSlides: true,
-            slidesPerView: 1,
-            spaceBetween: 30,
-            autoplay: {
-                delay: 4000,
-                disableOnInteraction: false,
-            },
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-            navigation: {
-                nextEl: ".swiper-button-next",
-                prevEl: ".swiper-button-prev",
-            },
-            breakpoints: {
-                640: {
-                    slidesPerView: 1
-                },
-                768: {
-                    slidesPerView: 2
-                },
-                1024: {
-                    slidesPerView: 3
-                },
-            },
-        });
-
-        new Swiper(".imageSwiper2", {
-            loop: true,
-            speed: 800,
-            autoplay: {
-                delay: 4000,
-                disableOnInteraction: false,
-            },
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-            navigation: {
-                nextEl: ".swiper-button-next",
-                prevEl: ".swiper-button-prev",
-            },
-        });
-    </script>
-
-    <!-- VIDEO LOOP CONTROL -->
-    <script>
-        const video = document.getElementById("conceptVideo");
-
-        if (video) {
-            const delay = 5000;
-
-            video.addEventListener("ended", () => {
-                setTimeout(() => {
-                    video.currentTime = 5;
-                    video.play();
-                }, delay);
-            });
-        }
     </script>
 
 </body>

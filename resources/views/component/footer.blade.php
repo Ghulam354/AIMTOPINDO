@@ -21,17 +21,17 @@
                 <div class="border-b border-white/30">
                     <p class="font-semibold text-black">{{ __('app.about_us') }}</p>
                     <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
-                        <a href="/Tentang/ProfilPerusahaan">{{ __('app.company_profile') }}</a>
-                        <a href="/Tentang/SumberDayaManusia">{{ __('app.human_resource') }}</a>
+                        <a href="/Tentang/ProfilPerusahaan">{{ __('app.prot') }}</a>
+                        <a href="/Tentang/SumberDayaManusia">{{ __('app.sdmt') }}</a>
                     </div>
                 </div>
 
                 <div class="border-b border-white/30 py-3">
                     <p class="font-semibold text-black">{{ __('app.business_area') }}</p>
                     <div class="ml-4 mt-2 space-y-2 text-sm grid grid-cols-1">
-                        <a href="/lingkupbisnis/Bioteknologi">{{ __('app.biotechnology') }}</a>
-                        <a href="/lingkupbisnis/NonChemicalProcessingTechnology">{{ __('app.non_chemical') }}</a>
-                        <a href="/lingkupbisnis/GasOilService">{{ __('app.gas_oil') }}</a>
+                        <a href="/lingkupbisnis/Bioteknologi">{{ __('app.title') }}</a>
+                        <a href="/lingkupbisnis/NonChemicalProcessingTechnology">{{ __('app.hero_title') }}</a>
+                        <a href="/lingkupbisnis/GasOilService">{{ __('app.ghero_title') }}</a>
                     </div>
                 </div>
                 <a href="/Galeri" class="block py-0.5 text-[#00A36A]">{{ __('app.gallery') }}</a>

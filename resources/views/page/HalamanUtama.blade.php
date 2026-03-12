@@ -64,7 +64,7 @@
         </h2>
 
         <!-- Description -->
-        <p class="font-semibold text-sm sm:text-base md:text-lg text-white leading-relaxed mx-auto max-w-3xl select-none"
+        <p class="font-medium text-sm sm:text-base md:text-lg text-white leading-relaxed mx-auto max-w-3xl select-none"
             data-aos="flip-right">
             {{__('app.aboutS')}}
         </p>
@@ -91,114 +91,139 @@
 
 
 <!-- section 3 -->
-<section class="bg-white py-16 px-6 md:px-12">
+<section class="bg-white py-12 md:py-16 px-4 sm:px-6 md:px-12">
 
     <!-- header -->
-    <div class="max-w-5xl mx-auto text-center mb-16">
-        <h2 class="font-extrabold
-                   text-3xl sm:text-4xl md:text-5xl
-                   text-[#00A36A] mb-6 select-none" data-aos="flip-up">
-            {{__('app.HSET')}}
+    <div class="max-w-5xl mx-auto text-center mb-12 md:mb-16">
+        <h2
+            class="font-extrabold text-3xl sm:text-4xl md:text-5xl
+                   text-[#00A36A] mb-6 select-none"
+            data-aos="flip-up">
+            {{ __('app.HSET') }}
         </h2>
 
-        <p class="font-semibold
-                  text-sm sm:text-base md:text-lg
-                  text-[#00A36A] leading-relaxed
-                  max-w-3xl mx-auto select-none" data-aos="flip-left">
+        <p
+            class="font-medium text-sm sm:text-base md:text-lg
+                   text-[#00A36A] leading-relaxed
+                   max-w-3xl mx-auto select-none"
+            data-aos="flip-left">
             {{ __('app.HSES') }}
         </p>
     </div>
 
-    <!-- title -->
-    <h2 class="text-center font-extrabold
-               text-3xl sm:text-4xl md:text-5xl
-               text-[#00A36A] mb-12 select-none" data-aos="flip-up">
-        {{__('app.CerT')}}
-    </h2>
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
 
-    <!-- swiper -->
-    <div class="max-w-7xl mx-auto">
+        {{-- ================= ISO ================= --}}
+        <div>
+            <h2 class="text-center font-extrabold
+                   text-2xl sm:text-3xl md:text-4xl
+                   text-[#00A36A] mb-10 select-none"
+                data-aos="flip-up">
+                {{__('app.isoC')}}
+            </h2>
 
-        <div
-            x-data="certificatePreview()"
-            class="max-w-7xl mx-auto relative">
-            <!-- SWIPER -->
-            <div class="swiper certificateSwiper py-6">
-                <div class="swiper-wrapper">
+            <div class="relative">
+                <div class="swiper isoSwiper py-6">
+                    <div class="swiper-wrapper">
 
-                    @php
-                    $certificates = [
-                    'ISO-9001-2015-n.jpg',
-                    'ISO-9001-2015.jpg',
-                    'ISO-14001-2015-n.jpg',
-                    'ISO-14001-2015.jpg',
-                    'ISO-45001-2018.jpg',
-                    'OHSAS-18001-2007.jpg'
-                    ];
-                    @endphp
+                        @foreach ($isoCertificates as $cert)
+                        <div class="swiper-slide flex justify-center">
+                            <a href="{{ asset($cert['img']) }}"
+                                data-fancybox="iso"
+                                data-caption="{{ $cert['title'] }}"
+                                class="group relative block cursor-zoom-in">
 
-                    @foreach ($certificates as $index => $cert)
-                    <div class="swiper-slide flex justify-center">
-                        <div class="relative cursor-zoom-in">
+                                <div class="absolute inset-0 bg-gray-200 animate-pulse rounded-xl"></div>
 
-                            <!-- Skeleton -->
-                            <div class="absolute inset-0 bg-gray-200 animate-pulse rounded-md"></div>
+                                <img src="{{ asset($cert['img']) }}"
+                                    class="w-[200px] sm:w-[240px] md:w-[300px]
+                                           max-w-full
+                                           shadow-xl rounded-xl bg-white
+                                           opacity-0 transition-all duration-500
+                                           group-hover:scale-105"
+                                    loading="lazy"
+                                    onload="
+                                        this.previousElementSibling.classList.add('hidden');
+                                        this.classList.remove('opacity-0');
+                                    ">
 
-                            <!-- IMAGE -->
-                            <img
-                                src="{{ asset('/asset/sertifikat/' . $cert) }}"
-                                @click="open({{ $index }})"
-                                class="w-[120px] sm:w-[200px] md:w-[320px]
-                               shadow-xl rounded-md bg-white
-                               opacity-0 transition-opacity duration-500"
-                                loading="lazy"
-                                onload="
-                            this.previousElementSibling.classList.add('hidden');
-                            this.classList.remove('opacity-0');
-                        ">
+                                <div class="absolute inset-0 bg-black/60 opacity-0
+                                            group-hover:opacity-100 transition
+                                            flex items-end p-4 rounded-xl">
+                                    <p class="text-white text-sm font-semibold">
+                                        {{ $cert['title'] }}
+                                    </p>
+                                </div>
+
+                            </a>
                         </div>
-                    </div>
-                    @endforeach
+                        @endforeach
 
+                    </div>
+
+                    <div class="swiper-pagination iso-pagination mt-6"></div>
                 </div>
             </div>
-            <!-- ===== MODAL PREVIEW (HARUS DI SINI) ===== -->
-            <!-- CERTIFICATE PREVIEW MODAL -->
-            <div
-                x-show="isOpen"
-                x-transition.opacity
-                @keydown.escape.window="close"
-                @click.self="close"
-                class="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 pt-[90px] pb-6"
-                x-cloak>
+        </div>
 
-                <!-- PREV -->
-                <button
-                    @click.stop="prev"
-                    class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white w-12 h-12 rounded-full">
-                    ❮
-                </button>
 
-                <!-- IMAGE (klik gambar TIDAK close) -->
-                <img
-                    :src="images[current]"
-                    @click.stop
-                    class="max-w-[90%] max-h-[85%] object-contain rounded-xl
-               bg-white p-3 shadow-2xl">
+        {{-- ================= HSE ================= --}}
+        <div>
+            <h2 class="text-center font-extrabold
+                   text-2xl sm:text-3xl md:text-4xl
+                   text-[#00A36A] mb-10 select-none"
+                data-aos="flip-up">
+                {{ __('app.HSEP') }}
+            </h2>
 
-                <!-- NEXT -->
-                <button
-                    @click.stop="next"
-                    class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white w-12 h-12 rounded-full">
-                    ❯
-                </button>
+            <div class="relative">
+                <div class="swiper hseSwiper py-6">
+                    <div class="swiper-wrapper">
 
+                        @foreach ($hseCertificates as $cert)
+                        <div class="swiper-slide flex justify-center">
+                            <a href="{{ asset($cert['img']) }}"
+                                data-fancybox="hse"
+                                data-caption="{{ $cert['title'] }}"
+                                class="group relative block cursor-zoom-in">
+
+                                <div class="absolute inset-0 bg-gray-200 animate-pulse rounded-xl"></div>
+
+                                <img src="{{ asset($cert['img']) }}"
+                                    class="w-[200px] sm:w-[240px] md:w-[300px]
+                                           max-w-full
+                                           shadow-xl rounded-xl bg-white
+                                           opacity-0 transition-all duration-500
+                                           group-hover:scale-105"
+                                    loading="lazy"
+                                    onload="
+                                        this.previousElementSibling.classList.add('hidden');
+                                        this.classList.remove('opacity-0');
+                                    ">
+
+                                <div class="absolute inset-0 bg-black/60 opacity-0
+                                            group-hover:opacity-100 transition
+                                            flex items-end p-4 rounded-xl">
+                                    <p class="text-white text-sm font-semibold">
+                                        {{ $cert['title'] }}
+                                    </p>
+                                </div>
+
+                            </a>
+                        </div>
+                        @endforeach
+
+                    </div>
+
+                    <div class="swiper-pagination hse-pagination mt-6"></div>
+                </div>
             </div>
-
         </div>
 
     </div>
+
 </section>
+
 
 <!-- SECTION LINGKUP BISNIS -->
 <section class="py-20 bg-gray-50">
@@ -207,7 +232,7 @@
         <!-- TITLE -->
         <div class="text-center mb-14">
             <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#00A36A]" data-aos="fade-down">
-                {{__('app.scope')}}
+                {{__('app.business_area')}}
             </h2>
             <p class="mt-4 text-[#00A36A]/80 font-semibold" data-aos="fade-up">
                 {{ __('app.card_business') }}
@@ -224,7 +249,7 @@
 
                 <!-- IMAGE -->
                 <div class="relative h-[290px] overflow-hidden">
-                    <img src="{{ asset('/asset/galeri/lingkup_bisnis/biotechnology/microbial_h2s_removal/bsru-cpp-donggi.jpg') }}"
+                    <img src="{{ asset('/asset/galeri/lingkup_bisnis/Bioteknologi/microbial_h2s_removal/bsru-cpp-donggi.jpg') }}"
                         class="w-full h-full object-cover
                                 group-hover:scale-110 transition duration-700" loading="lazy">
                     <div class="absolute inset-0 bg-black/40"></div>
@@ -235,7 +260,7 @@
                     <h3 class="text-xl font-extrabold text-[#00A36A] mb-2 select-none">
                         {{__('app.title')}}
                     </h3>
-                    <p class="text-sm font-semibold text-gray-600 select-none">
+                    <p class="text-sm font-medium text-gray-600 select-none">
                         {{__('app.card_bio')}}
                     </p>
                 </div>
@@ -247,7 +272,7 @@
                       transition duration-500" data-aos="flip-left">
 
                 <div class="relative h-[290px] overflow-hidden">
-                    <img src="{{ asset('/asset/galeri/lingkup_bisnis/nonchemicaltechnology/activated_carbon_production/activated-carbon-replacement.jpg') }}"
+                    <img src="{{ asset('/asset/Galeri/Lingkup_Bisnis/NonChemicalTeknologi/activated_carbon_production/activated-carbon-replacement.jpg') }}"
                         class="w-full h-full object-cover
                                 group-hover:scale-110 transition duration-700" loading="lazy">
                     <div class="absolute inset-0 bg-black/40"></div>
@@ -257,7 +282,7 @@
                     <h3 class="text-xl font-extrabold text-[#00A36A] mb-2 select-none">
                         {{__('app.hero_title')}}
                     </h3>
-                    <p class="text-sm font-semibold text-gray-600 select-none">
+                    <p class="text-sm font-medium text-gray-600 select-none">
                         {{__('app.card_non')}}
                     </p>
                 </div>
@@ -269,7 +294,7 @@
                       transition duration-500" data-aos="flip-left">
 
                 <div class="relative h-[290px] overflow-hidden">
-                    <img src="{{ asset('/asset/galeri/lingkup_bisnis/oil&gasservice/plantturnarroundservicemechanicalcleaning/cpp-donggi2.jpg') }}"
+                    <img src="{{ asset('/asset/galeri/lingkup_bisnis/OilGasService/plantturnarroundservicemechanicalcleaning/cpp-donggi2.jpg') }}"
                         class="w-full h-full object-cover
                                 group-hover:scale-110 transition duration-700" loading="lazy">
                     <div class="absolute inset-0 bg-black/40"></div>
@@ -279,7 +304,7 @@
                     <h3 class="text-xl font-extrabold text-[#00A36A] mb-2">
                         {{__('app.ghero_title')}}
                     </h3>
-                    <p class="text-sm font-semibold text-gray-600">
+                    <p class="text-sm font-medium text-gray-600">
                         {{__('app.card_gas')}}
                     </p>
                 </div>

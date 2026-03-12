@@ -85,22 +85,50 @@
 <section class="bg-white py-14 sm:py-20 overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
 
-    <h2 class="text-center text-xl sm:text-2xl md:text-3xl font-bold text-green-700 mb-8 sm:mb-10" data-aos="fade-up">
+    <h2
+      class="text-center text-xl sm:text-2xl md:text-3xl
+             font-bold text-green-700 mb-8 sm:mb-10"
+      data-aos="fade-up">
       {{ __('app.timt') }}
     </h2>
 
-    <div class="swiper imageSwiper overflow-hidden">
+    <div class="swiper imageSwiper2 overflow-hidden">
       <div class="swiper-wrapper items-center">
 
-        @foreach ($timkami as $image)
+        @foreach ($timkami as $item)
         <div class="swiper-slide">
-          <div class="w-full h-[200px] sm:h-[240px] md:h-[260px] lg:h-[300px] overflow-hidden rounded-xl shadow-lg">
-            <img
-              src="{{ asset($image) }}"
-              alt="Dokumentasi"
-              class="w-full h-full object-cover"
-              loading="lazy">
-          </div>
+          <a
+            href="{{ asset($item['img']) }}"
+            data-fancybox="tim-kami"
+            data-caption="{{ __($item['title_key']) }}"
+            class="group block">
+
+            <div
+              class="relative w-full h-[200px] sm:h-[240px] md:h-[260px] lg:h-[300px]
+                     overflow-hidden rounded-xl shadow-lg">
+
+              <!-- IMAGE -->
+              <img
+                src="{{ asset($item['img']) }}"
+                alt="{{ __($item['title_key']) }}"
+                class="w-full h-full object-cover
+                       transition-transform duration-500
+                       group-hover:scale-110"
+                loading="lazy">
+
+              <!-- HOVER OVERLAY -->
+              <div
+                class="absolute inset-0 bg-black/60
+                       opacity-0 group-hover:opacity-100
+                       transition flex items-end p-4">
+
+                <p class="text-white text-sm font-semibold">
+                  {{ __($item['title_key']) }}
+                </p>
+              </div>
+
+            </div>
+          </a>
         </div>
         @endforeach
 
@@ -109,5 +137,6 @@
 
   </div>
 </section>
+
 
 @endsection
