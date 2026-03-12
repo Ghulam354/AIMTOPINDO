@@ -180,7 +180,7 @@
 
                         <!-- TITLE -->
                         <div class="absolute bottom-4 left-4 right-4 text-white z-20 ">
-                            <h3 class="text-lg sm:text-xl font-semibold ">
+                            <h3 class="text-lg sm:text-xl font-semibold">
                                 {{ $loc['short'] }}
                             </h3>
                         </div>
